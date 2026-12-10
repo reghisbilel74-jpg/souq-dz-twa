@@ -1,1 +1,16 @@
 
+{
+  "packageId": "dz.souq.marketplace",
+  "host": "lucent-paprenjak-f25a1b.netlify.app",
+  "name": "سوق DZ",
+  "launcherName": "سوق DZ",
+  "display": "standalone",
+  "themeColor": "#0B0B0B",
+  "backgroundColor": "#0B0B0B",
+  "startUrl": "/",
+  "iconUrl": "https://lucent-paprenjak-f25a1b.netlify.app/icon.png",
+  "webManifestUrl": "https://lucent-paprenjak-f25a1b.netlify.app/manifest.json",
+  "fullScopeUrl": "https://lucent-paprenjak-f25a1b.netlify.app/",
+  "minSdkVersion": 21,
+  "orientation": "portrait"
+}
